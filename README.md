@@ -145,7 +145,7 @@ Built as the final mini-project of the *Machine Learning* module, Université Dj
 ## Author
 
 **Rania Mezouar** — Computer science student (entrepreneurship track).  
-LinkedIn: _add your profile link_ · GitHub: _add your username_
+LinkedIn: https://www.linkedin.com/in/mezouar-rania-manel-535ab03a7
 
 ## License
 
