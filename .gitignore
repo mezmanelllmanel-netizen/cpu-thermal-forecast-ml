@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# donnees personnelles (noms de processus) et artefacts generes
+data/*.csv
+data/*.json
+models/*.joblib
+results/
